@@ -12,7 +12,7 @@ const iconMap = { shopping: ShoppingBag, app: LayoutDashboard, code: Code2, ai: 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [activeTab, setActiveTab] = useState('All')
-  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://jovanta-technology.onrender.com'
+  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://Envento-technology.onrender.com'
   const [contact, setContact] = useState({ name: '', email: '', phone: '', message: '' })
   const [quote, setQuote] = useState({ name: '', email: '', phone: '', businessName: '', serviceType: '', budget: '', description: '' })
   const [contactState, setContactState] = useState({ loading: false, message: '', error: false })
